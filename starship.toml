@@ -1,4 +1,4 @@
-# Minimal Starship Config
+# Eye-Friendly Starship Config - Warm Colors
 format = """
 $directory\
 $git_branch\
@@ -7,7 +7,9 @@ $character
 """
 
 [directory]
-style = "blue"
+style = "bold cyan"
+truncation_length = 3
+truncate_to_repo = false
 
 [character]
 success_symbol = "[➜](bold green)"
@@ -15,7 +17,10 @@ error_symbol = "[➜](bold red)"
 
 [git_branch]
 symbol = " "
-style = "bold purple"
+style = "bold #4169E1" 
 
 [git_status]
-style = "red"
+style = "bold #1E90FF"
+ahead = "⇡"
+behind = "⇣"
+diverged = "⇕"
