@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Backup files
+*.backup
+*.bak
+
+# API keys (don't commit these!)
+.claude_api_key
+*api_key*
